@@ -1,0 +1,15 @@
+# Файлы Python
+__pycache__/
+*.pyc
+
+# Файлы данных программы
+*.json
+*.db
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Файлы системы
+.DS_Store
+Thumbs.db
